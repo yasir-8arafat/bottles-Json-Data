@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacityMl": 750,
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 39.99,
+    "lifeSpanYears": 10,
+    "canHoldHot": true,
+    "canHoldCold": true,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+  },
+  {
+    "id": 2,
+    "brand": "Nalgene",
+    "capacityMl": 1000,
+    "material": "BPA-Free Plastic",
+    "color": "Blue",
+    "price": 14.99,
+    "lifeSpanYears": 5,
+    "canHoldHot": false,
+    "canHoldCold": true,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1589365278144-c9e705f843ba"
+  },
+  {
+    "id": 3,
+    "brand": "CamelBak",
+    "capacityMl": 600,
+    "material": "Tritan Plastic",
+    "color": "Red",
+    "price": 19.99,
+    "lifeSpanYears": 4,
+    "canHoldHot": false,
+    "canHoldCold": true,
+    "inStock": false,
+    "image": "https://images.unsplash.com/photo-1622484212850-eb596d769edc"
+  },
+  {
+    "id": 4,
+    "brand": "Contigo",
+    "capacityMl": 500,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price": 24.99,
+    "lifeSpanYears": 8,
+    "canHoldHot": true,
+    "canHoldCold": true,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1559839914-17aae19cec71"
+  },
+  {
+    "id": 5,
+    "brand": "Swell",
+    "capacityMl": 750,
+    "material": "Insulated Stainless Steel",
+    "color": "White",
+    "price": 34.99,
+    "lifeSpanYears": 10,
+    "canHoldHot": true,
+    "canHoldCold": true,
+    "inStock": false,
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc"
+  }
+]
